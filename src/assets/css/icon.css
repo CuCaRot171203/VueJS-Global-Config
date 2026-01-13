@@ -1,0 +1,153 @@
+.icon {
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  mask-image: url("../icon/Icon.svg");
+  mask-repeat: no-repeat;
+  background-color: #c5ccd5;
+}
+
+.icon-default {
+  background: url("../icon/Icon.svg") no-repeat;
+  width: 20px;
+  height: 20px;
+}
+
+/** #REGION: HEADER ICONS **/
+
+/* Header Left */
+.ms-icon-nine-dot {
+  width: 20px;
+  height: 20px;
+  min-width: 24px;
+  mask-position: -80px -80px;
+  background-color: #6e737a !important;
+  transform: translate(2px, 0px);
+}
+
+/** #ENDREGION: HEADER ICONS **/
+
+/* #REGION: SIDEBAR ICONS **/
+
+/* Icon Dashboard */
+.icon-sb-dashboard {
+  width: 20px;
+  height: 18px;
+  min-width: 20px;
+  mask-position: 0 -778px;
+  background-color: #ffffffb3;
+}
+
+/* Icon Salary */
+.icon-sb-salary {
+  width: 20px;
+  height: 18px;
+  min-width: 20px;
+  mask-position: -120px -778px;
+  background-color: #ffffffb3;
+}
+
+/* Icon Salary Template */
+.icon-sb-salary-template {
+  width: 20px;
+  height: 18px;
+  min-width: 20px;
+  mask-position: -100px -778px;
+  background-color: #ffffffb3;
+}
+
+/* Icon Data Set Salary */
+.icon-sb-salary-data-set {
+  width: 20px;
+  height: 18px;
+  min-width: 20px;
+  mask-position: -20px -778px;
+  background-color: #ffffffb3;
+}
+
+/* Icon Salary Table */
+.icon-sb-salary-table {
+  width: 20px;
+  height: 18px;
+  min-width: 20px;
+  mask-position: -40px -778px;
+  background-color: #ffffffb3;
+}
+
+/* Icon Salary Payment */
+.icon-sb-salary-payment {
+  width: 20px;
+  height: 18px;
+  min-width: 20px;
+  mask-position: -60px -778px;
+  background-color: #ffffffb3;
+}
+
+/* Icon Salary Report */
+.icon-sb-salary-report {
+  width: 20px;
+  height: 18px;
+  min-width: 20px;
+  mask-position: -80px -778px;
+  background-color: #ffffffb3;
+}
+
+/* Icon Salary Setup */
+.icon-sb-salary-setup {
+  width: 20px;
+  height: 18px;
+  min-width: 20px;
+  mask-position: -140px -778px;
+  background-color: #ffffffb3;
+}
+
+/* Icon Dropdown */
+.icon-sb-dropdown {
+  width: 8px;
+  height: 12px;
+  min-width: 12px;
+  mask-position: -186px -781px;
+  background-color: #ffffffb3;
+  transform: translateY(4px) translateX(10px);
+}
+
+/* Icon toggle */
+.icon-sb-toggle {
+  width: 16px;
+  height: 16px;
+  min-width: 16px;
+  mask-position: -162px -779px;
+  background-color: #ffffffb3;
+}
+
+/* #ENDREGION: SIDEBAR ICONS **/
+
+/* #region: SALARY COMPOSITION */
+
+/* Icon Edit */
+.icon-sc-edit {
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  mask-position: -260px -100px;
+  background-color: #6e737a;
+}
+
+/* Icon plus */
+.icon-sc-plus {
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  mask-position: -220px 0px;
+  background-color: #ffffff;
+}
+
+/* Icon caret down */
+.icon-sc-caret-down {
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  mask-position: -100px 0;
+  background-color: #ffffff;
+}
+/* #endregion */
